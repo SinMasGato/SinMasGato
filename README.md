@@ -7,7 +7,7 @@
 
 ```bash
 $ whoami
-> Programador junior | Tecnología, desarrollo y ciberseguridad
+> Programador junior/Soporte Técnico | Tecnología, desarrollo y ciberseguridad
 
 $ cat enfoque.txt
 > No programo solo por código: construyo herramientas útiles,
